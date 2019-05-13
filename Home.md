@@ -36,39 +36,39 @@
 			* [找回密码](findpw)
 			
 		* 个人信息管理
-			* [获取用户信息](api/user/information/getinfo.md)
-			* [更改用户信息](api/user/information/updateinfo.md)
+			* [获取用户信息]
+			* [更改用户信息]
 			
 		* 老师账号管理
-			* [账号列表](api/user/account/teacherListChecked.md)
-			* [待审核账号列表](api/user/account/teacherListNotCheck.md)
-			* [审核账号](api/user/account/check.md)
+			* [账号列表]
+			* [待审核账号列表]
+			* [审核账号]
 
 	* 课程模块
 
 		* 公共
-			* [所有课程列表](api/paper/list.md)
-			* [获取课程信息](api/paper/list.md)
+			* [所有课程列表]
+			* [获取课程信息]
 			
 		* 老师
-			* [新增课程](api/paper/list.md)
-			* [老师的课程列表](api/paper/submit.md)
+			* [新增课程]
+			* [老师的课程列表]
 
 		* 学生
-			* [激活课程](api/paper/start.md)
-			* [学生的课程列表](api/paper/list.md)
+			* [激活课程]
+			* [学生的课程列表]
 
 	* 作业模块
 
 		* 老师
-			* [发布作业](api/review/submitStandard.md)
-			* [课程已发布作业列表](api/review/showStandard.md)
-			* [某课程已提交作业列表](api/review/paperListForJudge.md)
-			* [批改作业](api/review/paperListForJudge.md)
+			* [发布作业]
+			* [课程已发布作业列表]
+			* [某课程已提交作业列表]
+			* [批改作业]
 
 		* 学生
-			* [提交作业](api/review/showStandard.md)
-			* [已提交作业列表](api/review/paperListForJudge.md)
+			* [提交作业]
+			* [已提交作业列表]
 
 
 
