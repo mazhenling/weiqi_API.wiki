@@ -1,8 +1,8 @@
 # Index
 
 *  API
-  * [概述](api/schema.md)
-  * [Error code 对照表](api/error-code.md)
+  * [概述](aschema)
+  * [Error code 对照表](error-code)
 
   * 异步接口
 
