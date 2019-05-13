@@ -30,10 +30,10 @@
 	
 		* 注册登录
 			* [微信登录]
-			* [注册](api/user/account/register)
-			* [登录](api/user/account/login.md)
-			* [修改密码](api/user/account/changepw.md)
-			* [找回密码](api/user/account/findpw.md)
+			* [注册](aregister)
+			* [登录](login)
+			* [修改密码](hangepw)
+			* [找回密码](findpw)
 			
 		* 个人信息管理
 			* [获取用户信息](api/user/information/getinfo.md)
