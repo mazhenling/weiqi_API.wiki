@@ -30,7 +30,7 @@
 	
 		* 注册登录
 			* [微信登录]
-			* [注册](aregister)
+			* [注册](register)
 			* [登录](login)
 			* [修改密码](hangepw)
 			* [找回密码](findpw)
