@@ -76,8 +76,10 @@
 		* 老师
 			* [新增视频](uploadVedio)
 			* [修改视频内容](updateVedio)
+			* [查看视频列表](listVedio)
 
 		* 学生
+			* [查看视频列表](listVedio)
 
 
 
