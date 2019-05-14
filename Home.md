@@ -51,7 +51,8 @@
 			* [获取课程信息](courseInfo)
 			
 		* 老师
-			* [新增课程](submit)
+			* [新增课程](submitCourse)
+			* [修改课程信息](updateCourse)
 			* [老师的课程列表](myList)
 
 		* 学生
@@ -69,6 +70,14 @@
 		* 学生
 			* [提交作业]
 			* [已提交作业列表]
+			
+	* 课程模块
+
+		* 老师
+			* [新增视频](uploadVedio)
+			* [修改视频内容](updateVedio)
+
+		* 学生
 
 
 
