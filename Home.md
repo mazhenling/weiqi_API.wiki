@@ -29,7 +29,7 @@
 	* 账户模块
 	
 		* 注册登录
-			* [微信登录]
+			* [微信登录](loginwx)
 			* [注册](register)
 			* [登录](login)
 			* [修改密码](hangepw)
@@ -57,29 +57,40 @@
 
 		* 学生
 			* [激活课程](activate)
-			* [学生的课程列表]
+			* [学生的课程列表](myList)
+			
+	* 课节模块
+
+		* 公共
+			* [获取课节信息](infoClass)
+			
+		* 老师
+			* [提交课节信息](submitClass)
+			* [修改课节信息](updateClass)
+			* [删除课节信息](deleteClass)
+
 
 	* 作业模块
 
 		* 老师
-			* [发布作业](release)
+			* [发布作业](releaseHomework)
 			* [课程已发布作业列表](courseHomeworkList)
 			* [某课程已提交作业列表](studentHomeworkList)
-			* [批改作业]
+			* [批改作业](feedback)
 
 		* 学生
-			* [提交作业]
-			* [已提交作业列表]
+			* [提交作业](submitHomework)
+			* [已提交作业列表](studentHomeworkListForStudent)
 			
-	* 课程模块
+	* 视频模块
 
+		* 公共
+			* [获取课节信息](infoVedio)
 		* 老师
 			* [新增视频](uploadVedio)
 			* [修改视频内容](updateVedio)
-			* [查看视频列表](listVedio)
-
-		* 学生
-			* [查看视频列表](listVedio)
+			* [删除视频](deleteVedio)
+			* [查看视频信息](infoVedio)
 
 
 

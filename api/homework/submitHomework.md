@@ -1,21 +1,20 @@
-# 发布作业
+# 提交作业
 
 ## 
 
 ### Request schema
 
 ```
-POST /homework/release
+POST /homework/submit
 ```
 
 ### Params
 
 | 参数             | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---             | ---           | ---       | ---               | ---   |
-| `course_id `           | 课程名           | `int`  | 3              | `Yes` ||
-| `title `           | 题目        | `string`  | 'qwe'              | `No` |
-| `introduction `           | 介绍        | `string`  | 'qwe'              | `No` |
-| `end_time `           | 截止时间      | `string`  | '2019.5.6'              | `No` |
+| `class_id `           | 课节id           | `int`  | 3              | `Yes` ||
+| `content_word `           | 内容        | `string`  | '内容'              | `No` |
+| `content_img `           | 图片        | `string`  | '图片'              | `No` |
 
 ### Error code
 

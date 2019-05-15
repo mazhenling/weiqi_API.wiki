@@ -21,27 +21,88 @@ POST /course/my-list
 ### Sample response
 
 ```json
+{																															//用户为老师时，为以下内容   学生端返回内容在下面
+    "code": 0,
+    "data": {
+        "list": [
+            {
+                "id": 4,
+                "account_id": 20,
+                "name": "课程名字",
+                "catalog": "课程目录",
+                "introduction": "课程介绍test",
+                "start_time": "开始时间",
+                "end_time": "结束时间",
+                "can_experience": 1,
+                "experience_url": "体验视频链接",
+                "activation_code": "824FE165-9EF5-DBAF-B75E-460F2B6E12AD",
+                "activate_time": 0,
+                "create_time_stamp": 1557923537,
+                "update_time_stamp": 1557923572,
+                "status": 1,
+                "create_time": "2019-05-15 20:32",
+                "update_time": "2019-05-15 20:32",
+                "classList": [																	//课节信息
+                    {
+                        "id": 6,
+                        "course_id": 4,
+                        "title": "标题",
+                        "order": "顺序",
+                        "intro": "介绍test",
+                        "create_time_stamp": 1557924719,
+                        "update_time_stamp": 1557925455,
+                        "status": 1,
+                        "create_time": "2019-05-15 20:51",
+                        "update_time": "2019-05-15 21:04"
+                    }
+                ]
+            }
+        ]
+    }
+}
+
 {
     "code": 0,
     "data": {
         "list": [
             {
-                "id": 3,
+                "id": 4,
                 "account_id": 20,
-                "name": "mzl",
-                "catalog": "mzl",
-                "introduction": "mzl",
-                "start_time": "mzl",
-                "end_time": "mzl",
+                "name": "课程名字",
+                "catalog": "课程目录",
+                "introduction": "课程介绍test",
+                "start_time": "开始时间",
+                "end_time": "结束时间",
                 "can_experience": 1,
-                "experience_url": "https://www.baidu.com/",
-                "activation_code": "918A17C2-F2A4-F059-EA7A-EF7EF345501D",
-                "activate_time": 0,
-                "create_time_stamp": 1557802688,
-                "update_time_stamp": 0,
-                "status": 1,
-                "create_time": "2019-05-14 10:58",
-                "update_time": "1970-01-01 08:00"
+                "experience_url": "体验视频链接",
+                "activate_time": 1,
+                "create_time_stamp": 1557923537,
+                "create_time": "2019-05-15 20:32",
+                "teacher": {												//开课老师信息
+                    "id": 4,
+                    "account_id": 20,
+                    "nickname": "这是用户名",
+                    "phone": "18515003350",
+                    "create_time_stamp": 1557800053,
+                    "update_time_stamp": 1557801529,
+                    "status": 1,
+                    "create_time": "2019-05-14 10:14",
+                    "update_time": "2019-05-14 10:38"
+                },
+                "classList": [													//课节信息
+                    {
+                        "id": 6,
+                        "course_id": 4,
+                        "title": "标题",
+                        "order": "顺序",
+                        "intro": "介绍test",
+                        "create_time_stamp": 1557924719,
+                        "update_time_stamp": 1557925455,
+                        "status": 1,
+                        "create_time": "2019-05-15 20:51",
+                        "update_time": "2019-05-15 21:04"
+                    }
+                ]
             }
         ]
     }

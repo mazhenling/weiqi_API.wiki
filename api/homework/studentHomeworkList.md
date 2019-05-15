@@ -1,18 +1,18 @@
-# 课程已发布作业列表
+# 课程已提交作业列表
 
 ## 
 
 ### Request schema
 
 ```
-POST /homework/course-homework-list
+POST /homework/student-homework-list
 ```
 
 ### Params
 
 | 参数             | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---             | ---           | ---       | ---               | ---   |
-| `course_id`             | 课程id           | `int`       | 3               | `Yes`   |
+| `class_id`             | 课程id           | `int`       | 3               | `Yes`   |
 
 ### Error code
 
@@ -28,22 +28,30 @@ POST /homework/course-homework-list
     "data": {
         "list": [
             {
-                "id": 3,
-                "account_id": 20,
-                "name": "mzl",
-                "catalog": "mzl",
-                "introduction": "mzl",
-                "start_time": "mzl",
-                "end_time": "mzl",
-                "can_experience": 1,
-                "experience_url": "https://www.baidu.com/",
-                "activation_code": "918A17C2-F2A4-F059-EA7A-EF7EF345501D",
-                "activate_time": 0,
-                "create_time_stamp": 1557802688,
+                "id": 1,
+                "class_id": 6,
+                "account_id": 21,
+                "content_word": "内容",
+                "content_img": "图片",
+                "feedback": "",
+                "create_time_stamp": 1557928249,
                 "update_time_stamp": 0,
                 "status": 1,
-                "create_time": "2019-05-14 10:58",
-                "update_time": "1970-01-01 08:00"
+                "create_time": "2019-05-15 21:50",
+                "update_time": "1970-01-01 08:00",
+                "student": {																//学生信息
+                    "id": 1,
+                    "account_id": 21,
+                    "nickname": "mzl",
+                    "gender": 1,
+                    "level": 0,
+                    "birth_time": "1998.8.5",
+                    "create_time_stamp": 1557851420,
+                    "update_time_stamp": 0,
+                    "status": 1,
+                    "create_time": "2019-05-15 00:30",
+                    "update_time": "1970-01-01 08:00"
+                }
             }
         ]
     }
