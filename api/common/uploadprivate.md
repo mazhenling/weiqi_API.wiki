@@ -26,7 +26,7 @@ POST /common/upload/private-file
 {
     "code": 0,
     "data": {
-        "url": "http://pboo7hjli.bkt.clouddn.com/lab/news/天空之城.png",
+        "url": "http://private-file.dftyweiqi.com/weiqi/upload/home/homework/2019/05/16/1558010906/514.docx",
     }
 }
 ```

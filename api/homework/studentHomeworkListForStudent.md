@@ -31,7 +31,12 @@ POST /homework/my-list
                 "class_id": 6,
                 "account_id": 21,
                 "content_word": "内容",
-                "content_img": "图片",
+                "content_img": [
+                    {
+                        "url": "http://private-file.dftyweiqi.com/weiqi/upload/home/homework/2019/05/16/1558010906/514.docx",
+                        "filename": "514.docx"
+                    }
+                ],
                 "feedback": "",
                 "create_time_stamp": 1557928249,
                 "update_time_stamp": 0,

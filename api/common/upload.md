@@ -26,7 +26,7 @@ POST /common/upload/file
 {
     "code": 0,
     "data": {
-        "url": "http://multi-file.tc4ldl.com/agri/upload/declare/2018/11/17/74c41dfef953e71a9ecf28533d15cbb4",
+        "url": "http://file.dftyweiqi.com/weiqi/upload/recommend/2019/05/16/1558010685/514.docx"
     }
 }
 ```

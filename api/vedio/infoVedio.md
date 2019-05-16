@@ -29,10 +29,16 @@ POST /vedio/info
         "info": {
             "id": 4,
             "account_id": 20,
-            "url": "这是视频链接2",
+            "url": {								//链接
+                        "url": "http://private-file.dftyweiqi.com/weiqi/upload/home/homework/2019/05/16/1558010906/514.docx",
+                        "filename": "514.docx"
+                 },
             "title": "这是视频名称2",
             "content": "视频内容2test",
-            "img": "视频封面图",
+            "img": {											//封面图
+                        "url": "http://private-file.dftyweiqi.com/weiqi/upload/home/homework/2019/05/16/1558010906/514.docx",
+                        "filename": "514.docx"
+                 },
             "create_time_stamp": 1557922434,
             "update_time_stamp": 1557923108,
             "status": 1,
