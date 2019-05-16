@@ -17,6 +17,7 @@ POST /user/information/get-info
 
 | 值       | 含义                         |
 | ---      | ---                         |
+| `300104`      | `无效的账户`                         |
 
 ### Sample response
 

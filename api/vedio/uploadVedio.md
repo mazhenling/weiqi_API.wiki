@@ -12,9 +12,10 @@ POST /vedio/upload
 
 | 参数              | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---               | ---            | ---       | ---                 | ---   |
-| `url `           | 视频链接           | `string`  | 'mzl'              | `Yes` ||
-| `title `           | 标题        | `string`  | 'qwe'              | `No` |
-| `content `           | 内容描述       | `string`  | 'qwe'              | `Np` |
+| `url `           | 视频链接           | `string`  | '视频链接'              | `Yes` ||
+| `title `           | 标题        | `string`  | '标题'              | `No` |
+| `content `           | 内容描述       | `string`  | '内容描述'              | `No` |
+| `img `           | 视频封面图       | `string`  | '视频封面图'              | `No` |
 
 ### Error code
 

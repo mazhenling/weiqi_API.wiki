@@ -32,6 +32,7 @@ POST /vedio/info
             "url": "这是视频链接2",
             "title": "这是视频名称2",
             "content": "视频内容2test",
+            "img": "视频封面图",
             "create_time_stamp": 1557922434,
             "update_time_stamp": 1557923108,
             "status": 1,

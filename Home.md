@@ -5,6 +5,11 @@
   * [Error code 对照表](error-code)
 
   * 异步接口
+	
+	* 公共模块
+		* [上传文件](api/common/upload)
+		* [上传私密文件](api/common/uploadprivate)
+		* [获取私密文件下载链接](api/common/downloadprivate)
 
 	* 图文展示模块
 	
