@@ -35,10 +35,12 @@ POST /course/list-all
                 "end_time": "结束时间",
                 "can_experience": 1,
                 "experience_url": "体验视频链接",
-                "activate_time": 0,
+                "activate_time": 2,
                 "create_time_stamp": 1557923537,
+                "update_time_stamp": 1557923572,
                 "create_time": "2019-05-15 20:32",
-                "teacher": {													//开课老师信息
+                "update_time": "2019-05-15 20:32",
+                "teacher": {
                     "id": 4,
                     "account_id": 20,
                     "nickname": "这是用户名",
@@ -49,7 +51,7 @@ POST /course/list-all
                     "create_time": "2019-05-14 10:14",
                     "update_time": "2019-05-14 10:38"
                 },
-                "classList": [																//课节信息，注意是数组
+                "classList": [
                     {
                         "id": 6,
                         "course_id": 4,
@@ -61,6 +63,18 @@ POST /course/list-all
                         "status": 1,
                         "create_time": "2019-05-15 20:51",
                         "update_time": "2019-05-15 21:04"
+                    },
+                    {
+                        "id": 5,
+                        "course_id": 4,
+                        "title": "标题",
+                        "order": "顺序",
+                        "intro": "介绍",
+                        "create_time_stamp": 1557924666,
+                        "update_time_stamp": 0,
+                        "status": 1,
+                        "create_time": "2019-05-15 20:51",
+                        "update_time": "1970-01-01 08:00"
                     }
                 ]
             }
