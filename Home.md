@@ -103,6 +103,7 @@
 			* [修改视频内容](updateVedio)
 			* [删除视频](deleteVedio)
 			* [查看视频信息](infoVedio)
+			* [查看视频列表](listVedio)
 
 
 
