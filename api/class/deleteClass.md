@@ -12,7 +12,7 @@ POST /class/delete
 
 | 参数              | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---               | ---            | ---       | ---                 | ---   |
-| `id `           | 课节id           | `int`  | 4              | `Yes` ||
+| `id `           | 课节id           | `int`  | 4              | `Yes` |
 
 ### Error code
 

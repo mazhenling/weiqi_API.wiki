@@ -12,8 +12,8 @@ POST /class/submit
 
 | 参数              | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---               | ---            | ---       | ---                 | ---   |
-| `course_id `           | 课程id           | `int`  | 4              | `Yes` ||
-| `title `           | 标题           | `string`  | 'mzl'              | `No` ||
+| `course_id `           | 课程id           | `int`  | 4              | `Yes` |
+| `title `           | 标题           | `string`  | 'mzl'              | `No` |
 | `order `           | 顺序        | `string`  | 'qwe'              | `No` |
 | `intro `           | 介绍        | `string`  | 'qwe'              | `No` |
 | `vedio_ids `           | 视频id数组      | `array`  | [4,5]              | `No` |

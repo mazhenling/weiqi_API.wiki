@@ -12,7 +12,7 @@ POST /class/update
 
 | 参数              | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---               | ---            | ---       | ---                 | ---   |
-| `id `           | 课节id           | `int`  | 4              | `Yes` ||
+| `id `           | 课节id           | `int`  | 4              | `Yes` |
 | `title `           | 标题           | `string`  | '标题'              | `No` ||
 | `order `           | 顺序        | `string`  | '顺序'              | `No` |
 | `intro `           | 介绍        | `string`  | '介绍'              | `No` |

@@ -7,9 +7,9 @@
   * 异步接口
 	
 	* 公共模块
-		* [上传文件](api/common/upload)
-		* [上传私密文件](api/common/uploadprivate)
-		* [获取私密文件下载链接](api/common/downloadprivate)
+		* [上传文件](upload)
+		* [上传私密文件](uploadprivate)
+		* [获取私密文件下载链接](downloadprivate)
 
 	* 图文展示模块
 	
@@ -64,6 +64,13 @@
 			* [激活课程](activate)
 			* [学生的课程列表](myList)
 			
+	* 激活码模块
+
+		* 老师
+			* [新增激活码](addCode)
+			* [删除激活码](deleteCOde)
+			* [激活码列表](listCOde)
+	
 	* 课节模块
 
 		* 公共
