@@ -26,7 +26,7 @@ POST /code/add
 {
     "code": 0,
     "data": {
-        "status": true
+        "code": "6EB9982D-B078-73BE-C403-2F8978ED350F"
     }
 }
 ```
