@@ -64,6 +64,7 @@ POST /course/info
                     "status": 1,
                     "create_time": "2019-05-15 20:51",
                     "update_time": "2019-05-15 21:04"
+                    "learned": 0																			//0为未学
                 },
                 {
                     "id": 5,
@@ -76,6 +77,7 @@ POST /course/info
                     "status": 1,
                     "create_time": "2019-05-15 20:51",
                     "update_time": "1970-01-01 08:00"
+                    "learned": 1																						//0为已学
                 }
             ]
         }

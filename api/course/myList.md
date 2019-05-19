@@ -81,6 +81,7 @@ POST /course/my-list
                 "status": 1,
                 "create_time": "2019-05-15 20:32",
                 "update_time": "2019-05-15 20:32",
+								"process_rate": "100%"											//课程学习进度
                 "classList": [
                     {
                         "id": 6,
