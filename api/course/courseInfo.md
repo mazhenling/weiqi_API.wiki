@@ -65,6 +65,8 @@ POST /course/info
                     "create_time": "2019-05-15 20:51",
                     "update_time": "2019-05-15 21:04"
                     "learned": 0																			//0为未学
+                    "before": -1,																			//-1 为没有课前作业，0为课前作业未完成， 1为课前作业已完成
+                    "after": -1
                 },
                 {
                     "id": 5,
@@ -78,6 +80,8 @@ POST /course/info
                     "create_time": "2019-05-15 20:51",
                     "update_time": "1970-01-01 08:00"
                     "learned": 1																						//0为已学
+                    "before": -1,
+                    "after": 0
                 }
             ]
         }

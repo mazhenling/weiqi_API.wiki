@@ -17,6 +17,7 @@ POST /course/submit
 | `introduction `           | 介绍        | `string`  | 'qwe'              | `Yes` |
 | `start_time `           | 开始时间      | `string`  | '2019.5.6'              | `Yes` |
 | `end_time `           | 结束时间     | `string`  | '2019.5.13'              | `Yes` |
+| `img `           | 封面图url     | `string`  | 'https://www.baidu.com/'              | `Yes` |
 | `can_experience `           | 是否可体验      | `int`  | '1'  1为可体验，0为不可体验  | `Yes` |
 | `experience_url `           | 体验视频链接     | `string`  | 'https://www.baidu.com/'              | `No` |
 
