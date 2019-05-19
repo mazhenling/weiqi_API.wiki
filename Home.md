@@ -75,6 +75,7 @@
 
 		* 公共
 			* [获取课节信息](infoClass)
+			* [获取课节视频信息](listVedio)
 			
 		* 老师
 			* [提交课节信息](submitClass)
