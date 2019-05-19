@@ -29,6 +29,10 @@ POST /course/my-list
                 "id": 4,
                 "account_id": 20,
                 "name": "课程名字",
+								"img": {
+										"url": "",
+										"filename": ""
+								},
                 "catalog": "课程目录",
                 "introduction": "课程介绍test",
                 "start_time": "开始时间",
@@ -69,6 +73,10 @@ POST /course/my-list
                 "id": 4,
                 "account_id": 20,
                 "name": "课程名字",
+								"img": {
+										"url": "",
+										"filename": ""
+								},
                 "catalog": "课程目录",
                 "introduction": "课程介绍test",
                 "start_time": "开始时间",
