@@ -81,6 +81,7 @@ POST /course/info
                     "update_time": "1970-01-01 08:00"
                     "learned": 1																						//0为已学
                     "before": -1,
+                    "afterHomeworkId": 2,																								
                     "after": 0
                 }
             ]
