@@ -40,6 +40,7 @@ POST /course/info
             "update_time_stamp": 1557923572,
             "create_time": "2019-05-15 20:32",
             "update_time": "2019-05-15 20:32",
+						"is_activate": 1																				//1为已激活，0为未激活
             "teacher": {
                 "id": 4,
                 "account_id": 20,
