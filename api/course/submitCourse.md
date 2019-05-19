@@ -12,7 +12,7 @@ POST /course/submit
 
 | 参数              | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---               | ---            | ---       | ---                 | ---   |
-| `name `           | 课程名           | `string`  | 'mzl'              | `Yes` ||
+| `name `           | 课程名           | `string`  | 'mzl'              | `Yes` |
 | `catalog `           | 目录        | `string`  | 'qwe'              | `Yes` |
 | `introduction `           | 介绍        | `string`  | 'qwe'              | `Yes` |
 | `start_time `           | 开始时间      | `string`  | '2019.5.6'              | `Yes` |

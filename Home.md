@@ -54,6 +54,7 @@
 		* 公共
 			* [所有课程列表](listAll)
 			* [获取课程信息](courseInfo)
+			* [搜索课程](search)
 			
 		* 老师
 			* [新增课程](submitCourse)
