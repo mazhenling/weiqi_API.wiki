@@ -85,9 +85,12 @@
 
 	* 作业模块
 
+		* 公共
+			* [课程已发布作业列表](courseHomeworkList)
+			* [获取课程作业要求信息](infoHomework)
+			
 		* 老师
 			* [发布作业](releaseHomework)
-			* [课程已发布作业列表](courseHomeworkList)
 			* [某课程已提交作业列表](studentHomeworkList)
 			* [批改作业](feedback)
 
