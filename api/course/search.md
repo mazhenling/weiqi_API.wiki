@@ -77,7 +77,8 @@ POST /course/search
                         "create_time": "2019-05-15 20:51",
                         "update_time": "1970-01-01 08:00"
                     }
-                ]
+                ],
+                "is_activate": 1
             },
             {
                 "id": 5,
@@ -105,7 +106,8 @@ POST /course/search
                     "create_time": "2019-05-13 17:52",
                     "update_time": "1970-01-01 08:00"
                 },
-                "classList": []
+                "classList": [],
+                "is_activate": 1
             }
         ]
     }
