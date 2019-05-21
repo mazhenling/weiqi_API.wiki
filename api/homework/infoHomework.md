@@ -12,7 +12,7 @@ POST /homework/info
 
 | 参数             | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---             | ---           | ---       | ---               | ---   |
-| `class_id`             | 课程id           | `int`       | 3               | `Yes`   |
+| `homework_id`             | 作业id           | `int`       | 3               | `Yes`   |
 
 ### Error code
 
