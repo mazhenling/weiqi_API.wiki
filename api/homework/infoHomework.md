@@ -69,6 +69,7 @@ POST /homework/info
                     }
                 ],
                 "feedback": "",
+                "has_feedback": 1,
                 "create_time_stamp": 1558011067,
                 "update_time_stamp": 0,
                 "status": 1,
