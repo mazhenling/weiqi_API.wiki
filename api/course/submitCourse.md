@@ -15,6 +15,7 @@ POST /course/submit
 | `name `           | 课程名           | `string`  | 'mzl'              | `Yes` |
 | `catalog `           | 目录        | `string`  | 'qwe'              | `Yes` |
 | `introduction `           | 介绍        | `string`  | 'qwe'              | `Yes` |
+| `short_introduction `           | 简介        | `string`  | 'qwe'              | `No` |
 | `start_time `           | 开始时间      | `string`  | '2019.5.6'              | `Yes` |
 | `end_time `           | 结束时间     | `string`  | '2019.5.13'              | `Yes` |
 | `img `           | 封面图url     | `string`  | 'https://www.baidu.com/'              | `Yes` |

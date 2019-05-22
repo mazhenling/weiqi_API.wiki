@@ -31,6 +31,7 @@ POST /course/list-all
                 "name": "课程名字",
                 "catalog": "课程目录",
                 "introduction": "课程介绍test",
+                "short_introduction": "简介",
                 "start_time": "开始时间",
                 "end_time": "结束时间",
                 "can_experience": 1,
