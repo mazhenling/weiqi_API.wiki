@@ -89,6 +89,7 @@
 		* 公共
 			* [课程已发布作业列表](courseHomeworkList)
 			* [获取课程作业要求信息](infoHomework)
+			* [某课程已提交作业信息](studentHomeworkInfo)
 			
 		* 老师
 			* [发布作业](releaseHomework)
