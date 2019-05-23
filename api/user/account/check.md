@@ -12,7 +12,8 @@ POST /user/account/check
 
 | 参数              | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---               | ---            | ---       | ---                 | ---   |
-| `content`    | 账号是否通过            | `array`       | [{'id'=>1,'pass'=>1}]  对象数组,pass=1通过，=0不通过| `Yes`   |
+| `id`    | `老师账号id`            | `int`       | 1| `Yes`   |
+| `pass`    | `是否通过`            | `int`       | 1通过，0不通过| `Yes`   |
 
 ### Error code
 
