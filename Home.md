@@ -14,22 +14,18 @@
 	* 图文展示模块
 	
 		* 轮播图
-			* [添加]
-			* [删除]
-			* [修改]
-			* [获取]
-			
-		* 推荐信息
-			* [添加]
-			* [删除]
-			* [修改]
-			* [获取]
+			* [添加](addBanner)
+			* [删除](deleteBanner)
+			* [修改](updateBanner)
+			* [获取信息](infoBanner)
+			* [获取列表](listBanner)
 			
 		* 通知信息
-			* [添加]
-			* [删除]
-			* [修改]
-			* [获取]
+			* [添加](addNotify)
+			* [删除](deleteNotify)
+			* [修改](updateNotify)
+			* [获取信息](infoNotify)
+			* [获取列表](listNotify)
 
 	* 账户模块
 	
