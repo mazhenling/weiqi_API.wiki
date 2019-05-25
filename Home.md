@@ -83,7 +83,7 @@
 	* 作业模块
 
 		* 公共
-			* [课程已发布作业列表](courseHomeworkList)
+			* [课节已发布作业列表](classHomeworkList)
 			* [获取课程作业要求信息](infoHomework)
 			* [某课程已提交作业信息](studentHomeworkInfo)
 			

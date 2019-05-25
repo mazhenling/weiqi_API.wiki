@@ -5,14 +5,14 @@
 ### Request schema
 
 ```
-POST /homework/course-homework-list
+POST /homework/class-homework-list
 ```
 
 ### Params
 
 | 参数             | 描述           | 类型      | 默认值/示例         | 必须  |
 | ---             | ---           | ---       | ---               | ---   |
-| `course_id`             | 课程id           | `int`       | 3               | `Yes`   |
+| `class_id`             | 课节id           | `int`       | 3               | `Yes`   |
 
 ### Error code
 
@@ -33,6 +33,7 @@ POST /homework/course-homework-list
                 "title": "题目",
                 "introduction": "内容",
                 "end_time": "截止时间",
+                "before": 0,
                 "create_time_stamp": 1557927487,
                 "update_time_stamp": 0,
                 "status": 1,

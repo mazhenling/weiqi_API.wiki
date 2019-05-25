@@ -29,6 +29,10 @@ POST /course/list-all
                 "id": 4,
                 "account_id": 20,
                 "name": "课程名字",
+                "img": {
+                    "url": "http://private-file.dftyweiqi.com/weiqi/upload/recommend/2019/05/19/1558260617/本人身份证2.jpg",
+                    "filename": "本人身份证2.jpg"
+                },
                 "catalog": "课程目录",
                 "introduction": "课程介绍test",
                 "short_introduction": "简介",
