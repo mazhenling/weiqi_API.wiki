@@ -33,7 +33,7 @@
 			* [微信登录](loginwx)
 			* [注册](register)
 			* [登录](login)
-			* [修改密码](hangepw)
+			* [修改密码](changepw)
 			* [找回密码](findpw)
 			
 		* 个人信息管理
