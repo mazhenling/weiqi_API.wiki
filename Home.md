@@ -91,6 +91,7 @@
 			* [发布作业](releaseHomework)
 			* [某课程已提交作业列表](studentHomeworkList)
 			* [批改作业](feedback)
+			* [删除已发布作业](deleteClassHomework)
 
 		* 学生
 			* [提交作业](submitHomework)
